@@ -1,0 +1,5 @@
+1,Dr. Abida,Encologist,03111234567,d12,2000.00
+2,Dr. kernel noor bahadur,Neurology,03221234567,d34,26000.00
+3,Dr. Heera,Cardiology,03239876542,d89,50000.00
+4,Dr. Ali ahmed,cardiology,03216114042,d67,200.00
+
